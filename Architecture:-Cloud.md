@@ -28,9 +28,13 @@ https://aws.amazon.com/lambda/
 
 Hosts server-less function to render Angular universal express application.
 
+>> Lambda server-side rendering has been replaced by pre-rendering.
+
 ## API Gateway
 
 Makes it possible for anyone to access an application via the browser.
+
+>> API gateway replaced by pre-rendering static site.
 
 ## RDS
 
