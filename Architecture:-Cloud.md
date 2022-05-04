@@ -1,5 +1,7 @@
 This document will describe the optional but highly recommended curated cloud services being used and supported by the platform core.
 
+>> Services are shared between all druids which unlike modern hosting has limited impact on performance given cloud scalability.
+
 # AWS Suite
 
 ## Cognito
