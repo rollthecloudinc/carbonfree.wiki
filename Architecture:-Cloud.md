@@ -45,3 +45,5 @@ Druid does not use relational databases. Instead data storage is distributed thr
 https://aws.amazon.com/cloudfront/
 
 Exposes private AWS cloud resources and services to the public facing web. For example, exposes s3 / CDN assets that are used as part of application build.
+
+>> Any CDN can be used but will probably end up hosting from github.
