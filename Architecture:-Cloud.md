@@ -10,6 +10,8 @@ https://aws.amazon.com/cognito/
 
 Authentication and authorization for users.
 
+>> oauth flexibility
+
 ## Open Search
 
 https://aws.amazon.com/opensearch-service/
