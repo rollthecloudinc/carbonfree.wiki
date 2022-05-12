@@ -7,3 +7,5 @@ I also like the green principles site design.Perhaps we can kind of merry the tw
 https://principles.green/
 
 I also need to consider what the current ng-druid design looks like which aligns pretty well with the principles theme.
+
+One thing I really like is the way the design aligns well with the concept to extensions. Instrumentations = extensions or that is the way I see it in the context of druid cloud.
