@@ -1,1 +1,1 @@
-Built by non profit for non profits and beyond. Roll onto the web platform that protects the environment. Spread causes at the speed of light on modern web experiences and run in the entirely cloud and consume increasingly less energy than the typical website.
+Built by non profit for non profits and beyond. Roll onto the web platform that protects the environment. Spread causes at the speed of light on modern eco-friendly, low energy web experiences.
