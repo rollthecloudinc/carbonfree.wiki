@@ -18,4 +18,4 @@ When **standalone** sites are created the source code needs to be hosted on repo
 
 A hosted site can be converted to standalone but not the other way around. Once a site has its own dedicated repo it can no longer be treated as part of the shated hosting platform for the front-end experience.
 
-Actually all sites need their own dedicated s3 folder since otherwise there would be url collisions.
+Actually all sites need their own dedicated s3 folder since otherwise there would be url collisions. I wonder if one cloudfront rule could be created to capture the sitename as a subdomain and map it to a folder of the same name. Otherwise a separate cloudfront rule would be needed for each site.
