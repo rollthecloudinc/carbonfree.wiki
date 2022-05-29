@@ -14,8 +14,4 @@ Deployment to **AWS s3 + cloudfront** initially. Future alternatives: github, ne
 
 Dev
 
-When **standalone** sites are created the source code needs to be hosted on repo somewhere. This will be a minimal setup starting from spearhead. Users with development capabilities will be free to modify their individual project. Options for repo:
-
-* github
-* gitlab
-* aws (incur cost)
+When **standalone** sites are created the source code needs to be hosted on repo somewhere. This will be a minimal setup starting from spearhead. Users with development capabilities will be free to modify their individual project. Options for repo github, gitlab, aws.
