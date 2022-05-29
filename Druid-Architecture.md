@@ -1,6 +1,6 @@
 Architecture of druid admin.
 
-sitename.net0web.com
+sitename.net0web.com - To this end sitenames should be kept simple - card.rollthecloud.com isn't going to work.
 
 Provided site name.
 
