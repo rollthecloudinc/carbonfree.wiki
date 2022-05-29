@@ -1,6 +1,6 @@
 Architecture of druid admin.
 
-sitename.net0web.com - To this end sitenames should be kept simple - card.rollthecloud.com isn't going to work. Rename to rtc.
+sitename.net0web.com - To this end sitenames should be kept simple - card.rollthecloud.com isn't going to work. Rename to rtc. Although that is on a custom domain with dedicated resources. This really only applies to sites sharing the same code base. Sites that don't share the same code base are more flexible.
 
 Provided site name.
 
