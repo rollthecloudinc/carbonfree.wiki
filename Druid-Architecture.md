@@ -4,7 +4,7 @@ sitename.net0web.com - To this end sitenames should be kept simple - card.rollth
 
 Provided site name.
 
-Custom domain name ie. ng-druid.com, rollthecloud.com
+Custom domain name ie. ng-druid.com, rollthecloud.com, zingurus.com, classifieds-ui.com
 
 This would require validating ownership and/or providing instructions to change appropriate DNS records.
 
