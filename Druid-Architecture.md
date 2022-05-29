@@ -7,3 +7,7 @@ Provided site name.
 Custom domain name.
 
 This would require validating ownership and/or providing instructions for change DNS records.
+
+Deployment
+
+Deployment to AWS s3 + cloudfront initially. Future alternatives: github, netify, blockchain, google, microsoft, etc.
