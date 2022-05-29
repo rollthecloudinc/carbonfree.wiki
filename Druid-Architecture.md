@@ -6,7 +6,7 @@ Provided site name.
 
 Custom domain name ie. ng-druid.com, rollthecloud.com
 
-This would require validating ownership and/or providing instructions for change DNS records.
+This would require validating ownership and/or providing instructions to change appropriate DNS records.
 
 Deployment
 
