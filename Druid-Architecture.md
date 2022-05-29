@@ -4,7 +4,7 @@ sitename.net0web.com
 
 Provided site name.
 
-Custom domain name.
+Custom domain name ie. ng-druid.com, rollthecloud.com
 
 This would require validating ownership and/or providing instructions for change DNS records.
 
