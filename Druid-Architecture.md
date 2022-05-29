@@ -10,4 +10,4 @@ This would require validating ownership and/or providing instructions for change
 
 Deployment
 
-Deployment to AWS s3 + cloudfront initially. Future alternatives: github, netify, blockchain ([diode](https://diode.io/pricing/) or [fleek](https://fleek.co/)), google, microsoft, digital ocean, etc. Also can download zip of site and deploy manually yourself to any static host of your choosing.
+Deployment to **AWS s3 + cloudfront** initially. Future alternatives: github, netify, blockchain ([diode](https://diode.io/pricing/) or [fleek](https://fleek.co/)), google, microsoft, digital ocean, etc. Also can download zip of site and deploy manually yourself to any static host of your choosing.
