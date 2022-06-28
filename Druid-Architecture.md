@@ -6,7 +6,7 @@ Each druid will have the following repositories.
 
 * template: siteName
 
-The site contains the source code for the druid. This will be a clone of spearhead to start. In the future it could be an Angular schema.
+The site contains the source code for the druid. This will be a clone of spearhead to start. In the future it could become a angular build followed by druid schema install.
 
 ## Build
 
