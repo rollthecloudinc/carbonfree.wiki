@@ -39,3 +39,12 @@ AWS is not very sustainable at the moment. Therefore, this is a low priority at 
 ## Cloudflare
 
 Cloudflare will not be immediately supported but will following the MVP. Although the build directory can always be manually wired up with cloudflare.
+
+# APIs
+
+Additional APIs critical to druid.
+
+## Vertigo
+
+Vertigo is the primary serverless management API for druids. Vertigo is is used to authenticate and authorize writes to repos from the druid dashboard. For example, restricted those that have write access for panel pages inside a particular site.
+
