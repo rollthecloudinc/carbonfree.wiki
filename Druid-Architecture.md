@@ -64,6 +64,6 @@ Donors will also be provided with a dev environment to test changes before promo
 
 * siteName.druidcloud.dev
 
-# OnBoarding
+# Onboarding
 
 This section will describe the onboarding process for new donors.
