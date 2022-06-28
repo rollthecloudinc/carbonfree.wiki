@@ -19,3 +19,11 @@ The build contains the most recent dev and master static site build. The build i
 * template: siteName-objects
 
 The objects contains donor uploaded entity files and small media like images. During the build process this repo is copied into projects/spear/src/assets/objects making the user uploaded data easily available on the website.
+
+# Hosts
+
+These are the hosts for the static websites.
+
+## Github
+
+Github pages does not *easily support dynamic pages that don't physically exist falling back to an index. therefore, only sites that don't require fallback URLs can be hosted using Github pages.
