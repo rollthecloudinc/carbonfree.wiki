@@ -63,3 +63,7 @@ Examples:
 Donors will also be provided with a dev environment to test changes before promotion to production.
 
 * siteName.druidcloud.dev
+
+# OnBoarding
+
+This section will describe the onboarding process for new donors.
