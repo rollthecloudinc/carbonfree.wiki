@@ -24,6 +24,10 @@ The objects contains donor uploaded entity files and small media like images. Du
 
 These are the hosts for the static websites.
 
-## Github
+## Github Pages
 
 Github pages does not *easily support dynamic pages that don't physically exist falling back to an index. therefore, only sites that don't require fallback URLs can be hosted using Github pages.
+
+## Azure Static Web App
+
+Azure static web app has many additional features including fallbacks using redirects. Also the option to use CDNs to replicate static states across the world for quicker access to users in specific regions and limiting energy flow.
