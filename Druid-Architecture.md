@@ -31,3 +31,7 @@ Github pages does not *easily support dynamic pages that don't physically exist 
 ## Azure Static Web App
 
 Azure static web app has many additional features including fallbacks using redirects. Also the option to use CDNs to replicate static states across the world for quicker access to users in specific regions and limiting energy flow.
+
+## AWS
+
+AWS is not very sustainable at the moment. Therefore, this is a low priority at the moment. The build directory can always be manually or programmatically copied to AWS s3 or ec2 instance.
