@@ -46,5 +46,5 @@ Additional APIs critical to druid.
 
 ## Vertigo
 
-Vertigo is the primary serverless management API for druids. Vertigo is is used to authenticate and authorize writes to repos from the druid dashboard. For example, restricted those that have write access for panel pages inside a particular site.
+Vertigo is the primary serverless management API for druids. Vertigo is is used to authenticate and authorize writes to repos from the druid dashboard. For example, restricted those that have write access for panel pages inside a particular site. Vertigo will also be leveraged for provisioning new druids and automating updates.
 
