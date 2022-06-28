@@ -50,7 +50,7 @@ Vertigo is the primary serverless management API for druids. Vertigo is is used 
 
 # Domains
 
-Users will be able to choose from a variety of domains including providing their own although custom domains will not be part of the MVP.
+Donors will be able to choose from a variety of domains including providing their own although custom domains will not be part of the MVP.
 
 Examples:
 * siteName.druidcloud.org
@@ -59,3 +59,7 @@ Examples:
 * siteName.druidcloud.shop
 * siteName.druidcloud.store
 * ...
+
+Donors will also be provided with a dev environment to test changes before promotion to production.
+
+* siteName.druidcloud.dev
