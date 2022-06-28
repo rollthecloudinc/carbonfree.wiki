@@ -35,3 +35,7 @@ Azure static web app has many additional features including fallbacks using redi
 ## AWS
 
 AWS is not very sustainable at the moment. Therefore, this is a low priority at the moment. The build directory can always be manually or programmatically copied to AWS s3 or ec2 instance. Although this is not the favored hosting approach nor will be part of MVP.
+
+## Cloudflare
+
+Cloudflare will not be immediately supported but will following the MVP. Although the build directory can always be manually wired up with cloudflare.
