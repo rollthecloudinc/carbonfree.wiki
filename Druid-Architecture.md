@@ -56,4 +56,6 @@ Examples:
 * siteName.druidcloud.org
 * siteName.druidcloud.net
 * sitename.druidapps.com
+* siteName.druidcloud.shop
+* siteName.druidcloud.store
 * ...
