@@ -20,23 +20,23 @@ druidcloud.org
 
 druidcloud.menu
 
-## Bloggers
+## Blogger
 
 druidcloud.blog
 
-## Ad Promotions
+## Ad Campaign
 
 druidcloud.promo
 
-## Portfolios
+## Portfolio
 
 druidcloud.works
 
-## Venues
+## Venue
 
 druidcloud.vip
 
-## Events
+## Event
 
 druidcloud.events
 
