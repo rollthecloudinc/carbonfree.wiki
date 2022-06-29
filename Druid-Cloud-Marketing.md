@@ -4,7 +4,7 @@ All druid cloud websites will be branded for focusing on sustainability aspect o
 
 # Categories
 
-## Businesses
+## Business
 
 druidcloud.biz
 
