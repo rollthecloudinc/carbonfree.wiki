@@ -40,7 +40,7 @@ druidcloud.vip
 
 druidcloud.events
 
-## Social Clubs
+## Social Club
 
 druidcloud.club
 
