@@ -18,7 +18,7 @@ druidcloud.shop
 
 druidcloud.org
 
-## Restaurent
+## Restaurant
 
 druidcloud.menu
 
