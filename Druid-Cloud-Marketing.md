@@ -4,11 +4,11 @@ All druid cloud websites will be branded for focusing on sustainability aspect o
 
 # Categories
 
-## General Businesses
+## Businesses
 
 druidcloud.biz
 
-## Ecommerce Businesses
+## Ecommerce
 
 druidcloud.shop
 
