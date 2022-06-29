@@ -4,13 +4,13 @@ All druid cloud websites will be branded for focusing on sustainability aspect o
 
 # Categories
 
-## Charities
-
-druidcloud.org
-
 ## Corps and LLCs
 
 druidcloud.biz
+
+## Charities
+
+druidcloud.org
 
 ## Restaurent Menus
 
