@@ -24,11 +24,11 @@ druidcloud.menu
 
 druidcloud.blog
 
-## Ad campaigns and promotions
+## Ad Promotions
 
 druidcloud.promo
 
-## Artistic Portfolios
+## Portfolios
 
 druidcloud.works
 
@@ -36,7 +36,7 @@ druidcloud.works
 
 druidcloud.vip
 
-## Annual Events
+## Events
 
 druidcloud.events
 
