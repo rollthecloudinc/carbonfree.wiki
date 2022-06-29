@@ -8,6 +8,10 @@ All druid cloud websites will be branded for focusing on sustainability aspect o
 
 druidcloud.biz
 
+## Ecommerce Businesses
+
+druidcloud.shop
+
 ## Charities
 
 druidcloud.org
