@@ -12,7 +12,7 @@ druidcloud.biz
 
 druidcloud.shop
 
-## Charities
+## Charity
 
 druidcloud.org
 
