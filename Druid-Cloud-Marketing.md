@@ -45,13 +45,3 @@ druidcloud.events
 ## Social Club
 
 druidcloud.club
-
-# Druid
-
-## Organization
-
-.org mainsite
-
-## Training
-
-.training training site
