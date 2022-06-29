@@ -12,3 +12,7 @@ druidcloud.biz
 ## Restaurent Menus
 
 druidcloud.menu
+
+## Bloggers
+
+druidcloud.blog
