@@ -20,6 +20,14 @@ druidcloud.menu
 
 druidcloud.blog
 
+## Ad campaigns and promotions
+
+druidcloud.promo
+
+## Artistic Portfolios
+
+druidcloud.works
+
 # Druid
 
 ## Organization
