@@ -5,7 +5,7 @@ Built by non profit for non profits and beyond. Roll onto the web platform that 
 
 druidcloud.org
 
-## For profit Companies and LLCs
+## Corps and LLCs
 
 druidcloud.biz
 
