@@ -6,6 +6,10 @@ Individualalty
 
 # Categories
 
+## General
+
+druidcloud.net
+
 ## Business
 
 druidcloud.biz
