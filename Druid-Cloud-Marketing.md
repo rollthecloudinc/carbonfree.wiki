@@ -28,6 +28,14 @@ druidcloud.promo
 
 druidcloud.works
 
+## Venues
+
+druidcloud.vip
+
+## Annual Events
+
+druidcloud.events
+
 # Druid
 
 ## Organization
