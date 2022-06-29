@@ -2,6 +2,7 @@ Built by non profit for non profits and beyond. Roll onto the web platform that 
 
 All druid cloud websites will be branded for focusing on sustainability aspect of businesses. This will include carbon meter and other badges linking out to info about web sustainaibility.
 
+# Categories
 
 ## Charities
 
@@ -18,3 +19,13 @@ druidcloud.menu
 ## Bloggers
 
 druidcloud.blog
+
+# Druid
+
+## Organization
+
+.org mainsite
+
+## Training
+
+.training training site
