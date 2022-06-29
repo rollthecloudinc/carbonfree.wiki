@@ -26,7 +26,7 @@ druidcloud.org
 
 druidcloud.menu
 
-## Blogger
+## Blog
 
 druidcloud.blog
 
@@ -49,3 +49,7 @@ druidcloud.events
 ## Social Club
 
 druidcloud.club
+
+## Publication
+
+druidcloud.pub
