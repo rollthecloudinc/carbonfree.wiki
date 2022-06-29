@@ -16,7 +16,7 @@ druidcloud.shop
 
 druidcloud.org
 
-## Restaurent Menus
+## Restaurent
 
 druidcloud.menu
 
