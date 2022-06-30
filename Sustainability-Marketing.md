@@ -13,3 +13,5 @@ Optional AWS open search and s3 object storage available that can be communicate
 ## No Limitations
 
 New functionality can be added to druids either via extensions or custom programming. For the site builder extensions are available to add existing functionality on top of the core platform. Developers can work directly on the cloud or locally from a Github repo that has the source code for their druid.
+
+No Aggressive Caching
