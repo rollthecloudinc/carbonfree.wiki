@@ -15,3 +15,5 @@ Optional AWS open search and s3 object storage available that can be communicate
 New functionality can be added to druids either via extensions or custom programming. For the site builder extensions are available to add existing functionality on top of the core platform. Developers can work directly on the cloud or locally from a Github repo that has the source code for their druid.
 
 ## No Aggressive Caching
+
+Druids favor highly available, low latency, scalable infrastructure over aggressive, complex caching strategies for highly dynamic content. Achieved by favoring JSON first approach using server-less distributed NoSQL data models for storage. Druid uses Github itself as a primary storage mechanism for JSON files and media providing the added advantage of version history and promotion workflows using pull requests, reviews for data itself.
