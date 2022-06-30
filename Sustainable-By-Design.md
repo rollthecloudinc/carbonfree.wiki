@@ -1,4 +1,4 @@
-Sustainability is the key ingredient in druids architecture. Green web dev practices have not been bolted on but are solidified into core making the platform unique and able to offer the best of all worlds without sacrifice.
+Sustainability is the key ingredient in druids architecture. Green web dev practices have not been bolted on rather are solidified into core. The sustainability first approach makes druid unique offering the best of all worlds without sacrifice.
 
 ## No Server
 
