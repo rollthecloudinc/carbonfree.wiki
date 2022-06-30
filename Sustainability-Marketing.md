@@ -1,6 +1,6 @@
 ## No Server
 
-Druids are hosted on Microsoft cloud long established as the leader in using renewable energy. Microsoft has confirmed that 70% of data centers use renewable energy and the remaining 30% is reduced using carbon offsets.
+Druids are hosted on Microsoft cloud long established as the leader in using renewable energy. Microsoft has confirmed that 70% of data centers use renewable energy and the remaining 30% is reduced using carbon offsets. Druids are distributed the Microsoft global network of content delivery networks significantly decreasing distance to the end user resulting in less energy consumption and load time.
 
 ## No Database
 
