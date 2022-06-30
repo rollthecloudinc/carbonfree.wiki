@@ -1,5 +1,11 @@
+## No Server
+
 Druids are hosted on Microsoft cloud long established as the leader in using renewable energy. Microsoft has confirmed that 70% of data centers use renewable energy and the remaining 30% is reduced using carbon offsets.
 
+## No Database
+
 Druids don't require external databases like MySQL to run. Data is embedded into the application during the build process. This eliminates the need for a database and excessive external requests for APIs to fetch data.
+
+## No Middlemen
 
 Optional AWS open search and s3 object storage available that can be communicated with directly in the browser using secure zero-trust signed requests. Communicating with services directly in the browser does away with the need for additional APIs necessary to secure keys. Instead AWS signed requests provide a secure, flexible mechanism to communicate with all AWS services directly from within the browser alone.
