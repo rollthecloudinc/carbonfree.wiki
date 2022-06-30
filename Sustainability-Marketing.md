@@ -1,0 +1,1 @@
+Druids are hosted on Microsoft cloud long established as the leader in using renewable energy. Microsoft has confirmed that 70% of data centers use renewable energy and the remaining 30% is reduced using carbon offsets.
