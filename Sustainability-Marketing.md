@@ -4,7 +4,7 @@ Druids are hosted on Microsoft cloud long established as the leader in using ren
 
 ## No Database
 
-Druids don't require external databases like MySQL to run. Data is embedded into the application during the build process. This eliminates the need for a database and excessive external requests for APIs to fetch data. The traditional database model has been replaced using Github itself as storage for user uploaded content.
+Druids don't require external databases like MySQL to run. Data is embedded into the application during the build process. This eliminates the need for a database and excessive external requests for APIs to fetch data. The traditional database model has been replaced using Github itself as storage for user uploaded content stored in natural form and binary files for media.
 
 ## No Middlemen
 
