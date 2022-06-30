@@ -1,3 +1,5 @@
+Sustainability is the key ingredient in druids architecture. Green web dev practices have not been bolted on but are inherent part of what makes the platform unique and able to offer the best of all worlds without sacrifice.
+
 ## No Server
 
 Druids are hosted on Microsoft cloud long established as the leader in using renewable energy. Microsoft has confirmed that 70% of data centers use renewable energy and the remaining 30% is reduced using carbon offsets. Druids are distributed the Microsoft global network of content delivery networks significantly decreasing distance to the end user resulting in less energy consumption and load time.
