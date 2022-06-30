@@ -11,3 +11,5 @@ Druids don't require external databases like MySQL to run. Data is embedded into
 Optional AWS open search and s3 object storage available that can be communicated with directly in the browser using secure zero-trust signed requests. Communicating with services directly in the browser does away with the need for additional APIs necessary to secure keys. Instead AWS signed requests provide a secure, flexible mechanism to communicate with all AWS services directly from within the browser alone.
 
 ## No Limitations
+
+New functionality can be added to druids either via extensions or custom programming. For the site builder extensions are available to add existing functionality on top of the core platform. Developers can work directly on the cloud or locally from a Github repo that has the source code for their druid.
