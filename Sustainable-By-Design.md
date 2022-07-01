@@ -23,3 +23,5 @@ New functionality can be added to druids either via extensions or custom program
 ## No Caching
 
 Druids favor highly available, low latency, scalable infrastructure over aggressive, complex caching strategies for highly dynamic content. Achieved by favoring JSON first approach using server-less distributed NoSQL data models for storage. Druid uses Github itself as a primary storage mechanism for JSON files and media providing the added advantage of version history and promotion workflows using pull requests, reviews for data itself.
+
+Druid also follows the [principles of green software engineering](https://github.com/rollthecloudinc/druid/wiki/Green-Principles:-Alignment)_(draft)_ and [AWS sustainability pillar](https://docs.aws.amazon.com/wellarchitected/latest/sustainability-pillar/sustainability-pillar.html).
