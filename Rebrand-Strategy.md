@@ -1,1 +1,1 @@
-Druid is a site builder for modern sustainable websites. Druid follows the the principles of green software engineering.
+Druid is a site builder for modern sustainable websites. Druids are dependable, responsive, user-centric, inexpensive, and durable web experiences. Druids follow the principles of green software engineering and sustainability pillar of AWS well architected framework.
