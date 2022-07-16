@@ -1,0 +1,1 @@
+Druid is a site builder for modern sustainable websites. Druid follows the the principles of green software engineering.
