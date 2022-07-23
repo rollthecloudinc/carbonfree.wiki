@@ -1,0 +1,1 @@
+Druid is motivated by the desire to create a more environmentally friendly internet.
