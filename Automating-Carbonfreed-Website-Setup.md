@@ -18,7 +18,7 @@ This document outlines the current manual step process to begin a new carbonfree
 
 ### Bidirectional Write Access
 
-The SITE repository needs to be able to write to the BUILD repository to deploy the site. The BUILD repository is what contains the static assets that are hosted on the cloud.
+The SITE repository needs to be able to write to the BUILD repository to deploy the site. The BUILD repository is what contains the static assets that are hosted on the cloud vendor of choice.
 
 Create ssh deploy key.
 
