@@ -1,6 +1,6 @@
 This document outlines the current manual step process to begin a new carbonfreed website formerly known as a druid.
 
-> The ultimate goal will be to have the Climate Warrior app carry out all this supporting both rollthecloudinc and any other accounts with repo write access. Owners will maintain their own orgs repositories.
+> The ultimate goal will be to have the Climate Warrior app carry out all this supporting both rollthecloudinc and any other accounts with repo write access. Owners will maintain their own orgs repositories. One click to a modern hosted website free of carbon is the long term goal.
 
 # Repository 
 
