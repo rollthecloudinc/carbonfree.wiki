@@ -1,4 +1,4 @@
-This document outlines the current manual step process to begin a new carbon freed site.
+This document outlines the current manual step process to begin a new carbon freed site formerly known as a druid.
 
 # Repository 
 
