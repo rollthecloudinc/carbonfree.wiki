@@ -28,7 +28,7 @@ The below environment files need to have "spearhead" replaces with the site name
 
 It would be better to exclude these files and write them using the Github rest api instead.
 
-The prod domain name also needs to be updated inside the clientSettings object.
+The clientSettings redirect_uri and silent_redirect_uri also need to be changed to the proper prod domain.
 
 ## Security
 
