@@ -14,6 +14,8 @@ This document outlines the current manual step process to begin a new carbonfree
 1. Create build repository
 1. Create new dev branch
 
+> Spearhead is a starter kit for Quell (formerly druid). However, the automation process should be capable of supporting other modern, mvvm framework starter kits as well.
+
 ## Security
 
 ### Bidirectional Write Access
