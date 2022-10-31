@@ -18,7 +18,9 @@ This document outlines the current manual step process to begin a new carbonfree
 
 # Site Customization
 
-## Environment Files
+## Quell
+
+### Environment Files
 
 The below environment files need to have "spearhead" replaces with the site name. Also "rollthecloudinc" needs to be replaced with the owners repository name.
 
@@ -30,11 +32,11 @@ It would be better to exclude these files and write them using the Github rest a
 
 The clientSettings redirect_uri and silent_redirect_uri also need to be changed to the proper prod domain.
 
-## App Component
+### App Component
 
 The title needs to be changed or better yet add it to the environment pull from there.
 
-## Theming
+### Theming
 
 ### Favicon
 
