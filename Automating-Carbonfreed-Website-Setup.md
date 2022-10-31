@@ -101,7 +101,9 @@ Cloudfront distribution + s3
 
 # Blockers
 
-## Azure: Static Website Hostname
+## Azure
+
+### Static Website Hostname
 
 Azure go SDK nor REST API provides means of easily updating host name.
 
