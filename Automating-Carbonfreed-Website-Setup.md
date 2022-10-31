@@ -46,6 +46,8 @@ pbcopy < id_github_SITE_build
 
 Use private key as environment secret for SSH_DEPLOY_KEY variable below.
 
+> Once secrets and environment variable below os created keys don't need to be retained since new ones can always be generated.
+
 ## Variables
 
 ### Site Environment
