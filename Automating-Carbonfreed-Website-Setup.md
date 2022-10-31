@@ -44,11 +44,14 @@ User can provide favicon.
 
 ## Security
 
-### Repository Secret
+### Access Token and Repository Secret
 
-Create owner/org secret that will be used for Github actions.
+Create owner/org access token and add as secret that will be used for Github actions.
 
-Anything under rollthecloudinc doesn't require this since one has already been created RTC_GITHUB_REGISTRY under the org. However, executing a rtc workflow from outside the rtc org repo will require one I believe.
+Anything under rollthecloudinc doesn't require this since one has already been created RTC_GITHUB_REGISTRY under the org. However, executing a rtc workflow from outside the rtc org will require one.
+
+* Github app needs permission to create new access token for owner
+* Github App needs permission to create owner secret using access token.
 
 ### Bidirectional Write Access
 
