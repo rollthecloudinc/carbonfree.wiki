@@ -71,7 +71,7 @@ Global repository environment variables.
 
 > Github support with pages default. Azure is a bit more complex to automate.
 
-# Hosting Set-up
+# Hosting
 
 ## Azure
 
