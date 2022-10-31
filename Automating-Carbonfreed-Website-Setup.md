@@ -34,6 +34,10 @@ The clientSettings redirect_uri and silent_redirect_uri also need to be changed 
 
 The title needs to be changed or better yet add it to the environment pull from there.
 
+## Theming
+
+user can provide favicon.
+
 ## Security
 
 ### Bidirectional Write Access
