@@ -16,6 +16,18 @@ This document outlines the current manual step process to begin a new carbonfree
 
 > Spearhead is a starter kit for Quell (formerly druid). However, the automation process should be capable of supporting other modern, mvvm framework starter kits as well.
 
+# Site Customization
+
+## Environment Files
+
+The below environment files need to have "spearhead" replaces with the site name. Also "rollthecloudinc" needs to be replaced with the owners repository name.
+
+* environment.dev.ts
+* environment.prod.ts
+* environment.ts
+
+It would be better to exclude these files and write them using the Github rest api instead.
+
 ## Security
 
 ### Bidirectional Write Access
