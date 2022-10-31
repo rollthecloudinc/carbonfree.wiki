@@ -1,5 +1,7 @@
 This document outlines the current manual step process to begin a new carbon freed site formerly known as a druid.
 
+> The ultimate goal is to nail an end-point and have this all automated. Provide a simple, straight forward document for any configuration required like site name or optional like supporting multiple cloud vendors.
+
 # Repository 
 
 ## Initialization
@@ -40,7 +42,7 @@ Use private key as environment secret for SSH_DEPLOY_KEY variable below.
 
 ## Variables
 
-### Environment
+### Site Environment
 
 environments:
 * dev
@@ -52,7 +54,7 @@ environments:
 | OBJECTS_REPO  | owner/repo |
 | TARGET_BRANCH | master or dev |
 
-### Repository
+### Site Repository
 
 Global repository environment variables.
 
