@@ -14,4 +14,10 @@
 
 ### Environment
 
+| Name  | Value |
+| ------------- | ------------- |
+| ENVIRONMENT_NAME  | dev|prod  |
+| OBJECTS_REPO  | owner/repo |
+| TARGET_BRANCH | master|dev |
+
 ### Repository
