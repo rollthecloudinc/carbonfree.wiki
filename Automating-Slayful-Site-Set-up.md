@@ -70,3 +70,15 @@ Global repository environment variables.
 | AZURE_STATIC_WEB_APPS_API_TOKEN  | Deploy to Azure static web apps |
 
 > Github support with pages default. Azure is a bit more complex to automate.
+
+# Hosting Set-up
+
+## Azureb
+
+## Github Pages
+
+## AWS
+
+## Cloudflare
+
+## Internet Computer
