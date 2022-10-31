@@ -44,6 +44,12 @@ User can provide favicon.
 
 ## Security
 
+### Repository Secret
+
+Create owner/org secret that will be used for Github actions.
+
+Anything under rollthecloudinc doesn't require this since one has already been created RTC_GITHUB_REGISTRY under the org. However, executing a rtc workflow from outside the rtc org repo will require one I believe.
+
 ### Bidirectional Write Access
 
 The SITE repository needs to be able to write to the BUILD repository to deploy the site. The BUILD repository is what contains the static assets that are hosted on the cloud vendor of choice.
