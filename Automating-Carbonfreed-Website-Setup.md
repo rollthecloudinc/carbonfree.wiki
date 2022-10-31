@@ -79,6 +79,8 @@ Global repository environment variables.
 
 ## Azure
 
+The Azure go SDK can be used to set-up a dev and prod Azure Static Website. The exception is updating the host name. The host name of a Axure Static Web App can only currently be updated via the cli. See blockers section for more details about possible work arounds.
+
 ## Github
 
 ## AWS
@@ -89,6 +91,8 @@ Global repository environment variables.
 
 # Blockers
 
-## Azure 
+## Azure: Static Website Hostname
+
+Azure go SDK nor REST API provides means of easily updating host name.
 
 <img width="1440" alt="Screen Shot 2022-10-31 at 6 14 52 PM" src="https://user-images.githubusercontent.com/73197190/199120468-b5ea73fb-b5cc-43cf-a299-6d30b470114f.png">
