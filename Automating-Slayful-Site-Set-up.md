@@ -73,9 +73,9 @@ Global repository environment variables.
 
 # Hosting Set-up
 
-## Azureb
+## Azure
 
-## Github Pages
+## Github
 
 ## AWS
 
