@@ -62,3 +62,11 @@ Global repository environment variables.
 | ------------- | ------------- |
 | DESTINATION_REPO  | repository (no owner) – implicit to rtc at the moment. Will need to make more flexible.  |
 | SSH_DEPLOY_KEY | Private ssh key for write access from main repo to build repo. |
+
+## Build Environment
+
+| Name  | Value |
+| ------------- | ------------- |
+| AZURE_STATIC_WEB_APPS_API_TOKEN  | Deploy to Azure static web apps |
+
+> Github support with pages default. Azure is a bit more complex.
