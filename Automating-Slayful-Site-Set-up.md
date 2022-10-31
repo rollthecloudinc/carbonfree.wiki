@@ -10,7 +10,7 @@
 1. Create build repository
 1. Create new dev branch
 
-## Environment Variables
+## Variables
 
 ### Environment
 
