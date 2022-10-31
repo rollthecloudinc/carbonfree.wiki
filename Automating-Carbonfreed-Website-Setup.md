@@ -36,7 +36,9 @@ The title needs to be changed or better yet add it to the environment pull from 
 
 ## Theming
 
-user can provide favicon.
+### Favicon
+
+Cser can provide favicon.
 
 ## Security
 
