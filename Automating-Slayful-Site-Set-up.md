@@ -25,3 +25,10 @@ environments:
 | TARGET_BRANCH | master or dev |
 
 ### Repository
+
+Global repository environment variables.
+
+| Name  | Value |
+| ------------- | ------------- |
+| DESTINATION_REPO  | repository (no owner) – implicit to rtc at the moment. Will need to make more flexible.  |
+| SSH_DEPLOY_KEY | Private ssh key for write access from main repo to build repo. |
