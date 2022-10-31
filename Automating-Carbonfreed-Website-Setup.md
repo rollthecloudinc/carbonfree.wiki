@@ -86,3 +86,9 @@ Global repository environment variables.
 ## Cloudflare
 
 ## Internet Computer
+
+# Blockers
+
+## Azure 
+
+<img width="1440" alt="Screen Shot 2022-10-31 at 6 14 52 PM" src="https://user-images.githubusercontent.com/73197190/199120468-b5ea73fb-b5cc-43cf-a299-6d30b470114f.png">
