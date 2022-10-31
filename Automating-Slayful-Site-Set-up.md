@@ -16,8 +16,8 @@
 
 | Name  | Value |
 | ------------- | ------------- |
-| ENVIRONMENT_NAME  | dev|prod  |
+| ENVIRONMENT_NAME  | dev or prod  |
 | OBJECTS_REPO  | owner/repo |
-| TARGET_BRANCH | master|dev |
+| TARGET_BRANCH | master or dev |
 
 ### Repository
