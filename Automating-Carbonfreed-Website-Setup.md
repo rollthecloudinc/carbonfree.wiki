@@ -38,7 +38,7 @@ The title needs to be changed or better yet add it to the environment pull from 
 
 ### Favicon
 
-Cser can provide favicon.
+User can provide favicon.
 
 ## Security
 
