@@ -81,7 +81,7 @@ Global repository environment variables.
 
 # Hosting
 
-Carbonfreed websites run with high availability, low latency, minimal environmental impact across hybrid cloud CDNs.
+Carbonfreed websites run with high availability, low latency, minimal environmental impact across hybrid cloud CDNs and internet computer although hesitant to offer an unsustainable, blockchain option.
 
 ## Azure
 
