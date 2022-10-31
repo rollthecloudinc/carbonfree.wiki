@@ -109,21 +109,31 @@ Carbonfreed websites run with high availability, low latency, minimal environmen
 
 ## Azure
 
+POST /website/azure
+
 The Azure go SDK can be used to set-up a dev and prod Azure Static Website. The exception is updating the host name. The host name of a Axure Static Web App can only currently be updated via the cli. See blockers section for more details about possible work arounds.
 
 ## Github
+
+POST /website/github
 
 We could probably either use Github actions or the rest api. For consistency the rest api might be best.
 
 ## AWS
 
+POST /website/aws
+
 Cloudfront distribution + s3
 
 ## Cloudflare
 
+POST /website/cloudflare
+
 ?
 
 ## Internet Computer
+
+POST /website/fleek
 
 ?
 
