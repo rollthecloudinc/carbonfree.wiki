@@ -10,6 +10,32 @@
 1. Create build repository
 1. Create new dev branch
 
+## Security
+
+Create ssh deploy key.
+
+```bash
+ssh-keygen -t ed25519 -C "emailaddress"
+```
+
+preferred name: id_github_SITE_build
+
+Copy PUBLIC key to clipboard.
+
+```bash
+pbcopy < id_github_SITE_build.pub
+```
+
+Add copied SSH key to setting inside BUILD repo.
+
+Copy private key.
+
+```bash
+pbcopy < id_github_SITE_build
+```
+
+Use private key as environment secret for SSH_DEPLOY_KEY variable below.
+
 ## Variables
 
 ### Environment
