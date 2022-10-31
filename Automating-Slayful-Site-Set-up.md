@@ -14,6 +14,10 @@
 
 ### Environment
 
+environments:
+* dev
+* prod
+
 | Name  | Value |
 | ------------- | ------------- |
 | ENVIRONMENT_NAME  | dev or prod  |
