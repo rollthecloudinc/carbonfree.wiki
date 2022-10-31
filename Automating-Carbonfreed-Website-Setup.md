@@ -83,11 +83,19 @@ The Azure go SDK can be used to set-up a dev and prod Azure Static Website. The 
 
 ## Github
 
+We could probably either use Github actions or the rest api. For consistency the rest api might be best.
+
 ## AWS
+
+Cloudfront distribution + s3
 
 ## Cloudflare
 
+?
+
 ## Internet Computer
+
+?
 
 # Blockers
 
