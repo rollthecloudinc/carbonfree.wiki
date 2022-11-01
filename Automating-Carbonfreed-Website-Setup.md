@@ -126,6 +126,8 @@ The Azure go SDK can be used to set-up a dev and prod Azure Static Website. The 
 
 For azure the BUILD also needs two environments set-up: dev and prod. Probably easier to create the build as well from a template repository with the environments already setup and anything else that needs to be configured.
 
+The auto generated workflow file by azure also needs to be removed unless there is a way to create the static app without that file being auto added to the repo.
+
 ## Github
 
 POST /website/github
