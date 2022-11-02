@@ -83,6 +83,10 @@ Use private key as environment secret for SSH_DEPLOY_KEY variable below.
 
 > Once secrets and environment variable below os created keys don't need to be retained since new ones can always be generated.
 
+### Resource Permissions
+
+Rows need to be created inside resources2 key spaces table to allow write access to dev and prod objects repositories. The key spaces governance model is an additional safety measure in place to prevent bad actors.
+
 ## Variables
 
 ### Site Environment
