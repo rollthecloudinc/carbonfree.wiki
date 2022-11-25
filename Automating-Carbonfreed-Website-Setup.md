@@ -87,6 +87,8 @@ Use private key as environment secret for SSH_DEPLOY_KEY variable below.
 
 Rows need to be created inside resources2 key spaces table to allow write access to dev and prod objects repositories. The key spaces governance model is an additional safety measure in place to prevent bad actors.
 
+> HEDGE Store now implicitly grants owners write permissions to their repos. Rows inside resources2 will only be required for other users that require write access to repos outside their name on Github.
+
 ## Variables
 
 ### Site Environment
