@@ -23,8 +23,8 @@ References:
 
 Architecture:
 
-* Site Adaptors
-  * Spearhead
+* Site Entity Adaptors
+  * Spearhead | SpearheadSiteEntityAdaptor
   * Other MVVM framework starter kits
 
 # Site Customization
