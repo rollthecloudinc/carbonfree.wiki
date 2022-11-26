@@ -19,6 +19,7 @@ This document outlines the current manual step process to begin a new carbonfree
 References:
 
 * Create new repository from template repository using REST API. https://docs.github.com/en/rest/repos/repos#create-a-repository-using-a-template
+* Example in Python using REST API to create new branch. https://gist.github.com/auwsome/123ae1f493dfd9b08434
 
 # Site Customization
 
