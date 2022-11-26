@@ -46,6 +46,8 @@ It would be better to exclude these files and write them using the Github rest a
 
 The clientSettings redirect_uri and silent_redirect_uri also need to be changed to the proper prod domain.
 
+These files can be added to the zip and used with golang templates to fill in dynamic content. Just like what is done with the elastic search and CQL templates.
+
 ### App Component
 
 The title needs to be changed or better yet add it to the environment pull from there.
