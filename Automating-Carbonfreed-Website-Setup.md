@@ -16,6 +16,10 @@ This document outlines the current manual step process to begin a new carbonfree
 
 > The automation process should be capable of supporting other modern, mvvm framework starter kits as well NOT just SPeaRhead.
 
+References:
+
+* Create new repository from template repository using REST API. https://docs.github.com/en/rest/repos/repos#create-a-repository-using-a-template
+
 # Site Customization
 
 ## SPeaRhead
