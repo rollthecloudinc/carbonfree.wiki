@@ -26,6 +26,9 @@ Architecture:
 * Site Entity Adaptors
   * Spearhead | SpearheadSiteEntityAdaptor
   * Other MVVM framework starter kits
+    * NuxtSiteEntityAdaptor
+
+Do we really need separate adaptors. Could just have one adaptor with a config for the template repo to copy. Each separate starter site would be different repository template.
 
 # Site Customization
 
