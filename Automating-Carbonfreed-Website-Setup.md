@@ -66,6 +66,8 @@ Create owner/org access token and add as secret that will be used for Github act
 
 Anything under rollthecloudinc doesn't require this since one has already been created RTC_GITHUB_REGISTRY under the org. However, executing a rtc workflow from outside the rtc org will require one.
 
+THIS IS A CRITICAL STEP -> The site build will fail because it won't be able to access the Github packages for quell. You need to create this key in your Github account under the main user for the account classic token.
+
 * Github app needs permission to create new access token for owner
 * Github App needs permission to create owner secret using access token.
 
